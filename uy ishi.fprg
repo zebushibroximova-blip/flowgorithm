@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="uy ishi"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 02:48:20 PM"/>
+        <attribute name="created" value="dXNlcjtERVNLVE9QLUFOMElVRkw7MjAyNi0xMi0wMzswMjo0Mjo0MCBQTTsyNzk3"/>
+        <attribute name="edited" value="dXNlcjtERVNLVE9QLUFOMElVRkw7MjAyNi0xMi0wMzswMjo0ODoyMCBQTTsxOzI5MDk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, s, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;n kiriting&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="s" expression="0"/>
+            <for variable="i" start="2" end="n" direction="inc" step="2">
+                <assign variable="s" expression="s+i"/>
+            </for>
+            <output expression="s" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="do"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 04:01:37 PM"/>
+        <attribute name="created" value="dXNlcjtERVNLVE9QLUFOMElVRkw7MjAyNi0xMi0wNTswMzo0OTo1MiBQTTsyODEw"/>
+        <attribute name="edited" value="dXNlcjtERVNLVE9QLUFOMElVRkw7MjAyNi0xMi0wNTswNDowMTozNyBQTTsxOzI5MTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="miqdor" type="Integer" array="False" size=""/>
+            <do expression="miqdor&lt;1 or miqdor&gt;50">
+                <output expression="&quot;miqdorni kiriuting:(1-50)&quot;" newline="True"/>
+                <input variable="miqdor"/>
+            </do>
+            <output expression="&quot;qabul qilindi:&quot; &amp; miqdor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
